@@ -42,5 +42,23 @@
       "id": "WeWUFo5Le38"
     }
   ],
+  "fornecedores": [
+    {
+      "id": "1",
+      "nome": "Carlos",
+      "razao_social": "Pet Alimentos Ltda.",
+      "cpf/cnpj": "12.345.678/0001-90",
+      "telefone": "(47) 99999-1111",
+      "servico": "Ração"
+    },
+    {
+      "id": "2",
+      "nome": "Marina",
+      "razao_social": "VetMais Distribuidora",
+      "cpf/cnpj": "123.456.789-10",
+      "telefone": "(47) 98888-2222",
+      "servico": "Medicamentos"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }

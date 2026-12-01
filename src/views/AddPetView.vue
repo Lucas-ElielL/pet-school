@@ -1,6 +1,6 @@
 <script setup>
 import { onMounted, ref } from 'vue';
-import { RouterLink, useRouter } from 'vue-router';
+import { useRouter } from 'vue-router';
 
 const novoPet = ref({
   nome: '',
@@ -9,9 +9,6 @@ const novoPet = ref({
 });
 
 const router = useRouter();
-
-// aqui estou declarando a API que vai retornar a listagem de todos os pets
-// será reponsavel por cadastrar novos pets
 
 const API_URL = 'http://localhost:3000';
 const tutores = ref([]);

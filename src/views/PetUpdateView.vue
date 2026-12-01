@@ -4,28 +4,24 @@
   const tutores = ref([]);
   const route = useRoute();
   const API_URL = 'http://localhost:3000';
-  const novoTutor = {
-    id: '',
-    nome: '',
-    telefone: '',
-  }
+  const pet = ref({})
 
   async function carregarTutor() {
 
-  const respostaPet = await fetch(`${API_URL}/pets/${idPet}`);
+  const respostaPet = await fetch(`${API_URL}/pets/${id}`);
   pet.value = await respostaPet.json();
 
   const respostaTutor = await fetch(`${API_URL}/tutores`);
   tutores.value = await respostaTutor.json();
   }
   async function atualizarNome(id, dados) {
-    const resposta = await fetch(`${API_URL}/tutores/${id}`,
+    const atualizarPet = await fetch(`${API_URL}/tutores/${id}`,
       {
         method: "PATCH",
         body: JSON.stringify(dados)
       }
     );
-
+      pet = atualizarPet
   }
 
   onMounted(carregarTutor);

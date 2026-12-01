@@ -9,9 +9,6 @@ const novoTutor = ref({
 
 const router = useRouter();
 
-// aqui estou declarando a API que vai retornar a listagem de todos os pets
-// será reponsavel por cadastrar novos pets
-
 const API_URL = 'http://localhost:3000';
 const tutores = ref([]);
 const carregandoTutores = ref(true);
