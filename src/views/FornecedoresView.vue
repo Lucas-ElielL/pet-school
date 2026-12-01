@@ -26,6 +26,7 @@ async function exluirFornecedor(id) {
 }
 
 onMounted(carregarDados);
+//Observação: A página de atualizar e de criar/cadastrar um fornecedor estão dadndo probleam. A página de cadastro não está carregando e a de atualizar não está completa.
 </script>
 
 <template>
